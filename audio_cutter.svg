@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="16" x2="210" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3c86c4"/>
+      <stop offset="0.48" stop-color="#1a4a78"/>
+      <stop offset="1" stop-color="#101820"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="58" x2="0" y2="198" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d2efff"/>
+      <stop offset="0.42" stop-color="#4aa8f0"/>
+      <stop offset="1" stop-color="#1d6eb8"/>
+    </linearGradient>
+    <filter id="sh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+  <rect x="14" y="12" width="228" height="232" rx="54" fill="url(#bg)" filter="url(#sh)"/>
+  <rect x="16" y="14" width="224" height="228" rx="52" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+  <ellipse cx="128" cy="58" rx="78" ry="22" fill="#ffffff" fill-opacity="0.08"/>
+  <rect x="98" y="52" width="60" height="152" rx="10" fill="#f1c40f" fill-opacity="0.30"/>
+  <path d="M 38.0 94.1 L 40.0 84.8 L 42.0 78.3 L 44.0 75.2 L 46.0 75.2 L 48.0 77.7 L 50.0 81.5 L 52.0 85.6 L 54.0 88.9 L 56.0 90.8 L 58.0 91.1 L 60.0 90.3 L 62.0 89.2 L 64.0 88.8 L 66.0 90.2 L 68.0 94.1 L 70.0 100.6 L 72.0 101.7 L 74.0 100.5 L 76.0 90.4 L 78.0 81.6 L 80.0 75.6 L 82.0 73.2 L 84.0 74.8 L 86.0 80.0 L 88.0 87.9 L 90.0 97.2 L 92.0 101.7 L 94.0 101.7 L 96.0 100.1 L 96.0 155.9 L 94.0 154.3 L 92.0 154.3 L 90.0 158.8 L 88.0 168.1 L 86.0 176.0 L 84.0 181.2 L 82.0 182.8 L 80.0 180.4 L 78.0 174.4 L 76.0 165.6 L 74.0 155.5 L 72.0 154.3 L 70.0 155.4 L 68.0 161.9 L 66.0 165.8 L 64.0 167.2 L 62.0 166.8 L 60.0 165.7 L 58.0 164.9 L 56.0 165.2 L 54.0 167.1 L 52.0 170.4 L 50.0 174.5 L 48.0 178.3 L 46.0 180.8 L 44.0 180.8 L 42.0 177.7 L 40.0 171.2 L 38.0 161.9 Z" fill="url(#wave)"/>
+  <path d="M 160.0 101.7 L 162.0 101.7 L 164.0 100.3 L 166.0 94.3 L 168.0 87.6 L 170.0 81.2 L 172.0 76.4 L 174.0 74.4 L 176.0 75.8 L 178.0 80.9 L 180.0 89.1 L 182.0 99.5 L 184.0 101.7 L 186.0 99.4 L 188.0 91.4 L 190.0 86.7 L 192.0 85.4 L 194.0 87.4 L 196.0 91.8 L 198.0 97.5 L 200.0 101.7 L 202.0 101.7 L 204.0 101.7 L 206.0 101.7 L 208.0 101.7 L 210.0 101.7 L 212.0 101.7 L 214.0 101.7 L 216.0 101.7 L 218.0 99.6 L 218.0 156.4 L 216.0 154.3 L 214.0 154.3 L 212.0 154.3 L 210.0 154.3 L 208.0 154.3 L 206.0 154.3 L 204.0 154.3 L 202.0 154.3 L 200.0 154.3 L 198.0 158.5 L 196.0 164.2 L 194.0 168.6 L 192.0 170.6 L 190.0 169.3 L 188.0 164.6 L 186.0 156.6 L 184.0 154.3 L 182.0 156.5 L 180.0 166.9 L 178.0 175.1 L 176.0 180.2 L 174.0 181.6 L 172.0 179.6 L 170.0 174.8 L 168.0 168.4 L 166.0 161.7 L 164.0 155.7 L 162.0 154.3 L 160.0 154.3 Z" fill="url(#wave)"/>
+  <path d="M100 64 v128 M156 64 v128 M100 64 h14 M100 192 h14 M156 64 h-14 M156 192 h-14"
+        fill="none" stroke="#ffe08a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

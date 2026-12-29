@@ -1,0 +1,15 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Аудио резачка
+Name[bg]=Аудио резачка
+GenericName=Аудио редактор
+Comment=Прослушване и изрязване на WAV и MP3
+Comment[bg]=Прослушване и изрязване на WAV и MP3
+Exec=/usr/bin/python3 /home/user/audio_cutter.py
+Path=/home/user
+Icon=/home/user/audio_cutter.png
+Terminal=false
+Categories=AudioVideo;Audio;
+Keywords=wav;mp3;audio;cut;резачка;
+StartupNotify=true
